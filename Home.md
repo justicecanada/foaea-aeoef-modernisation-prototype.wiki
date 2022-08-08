@@ -1,0 +1,21 @@
+Welcome to the FOAEA modernisation prototype wiki!
+
+# Training materials
+
+- [Mozilla Developer Network's Learn web development series](https://developer.mozilla.org/en-US/docs/Learn) (focus on the HTML, CSS, JavaScript, Web forms, and Accessibility modules to start).
+- [HTML](https://html.spec.whatwg.org/multipage/), [CSS](https://www.w3.org/TR/css/), and [JavaScript](https://tc39.es/ecma262/) specifications.
+- Mozilla Developer Network's [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference), and [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) references.
+- [Web Content Accessibility Guidelines 2.x](https://www.w3.org/WAI/standards-guidelines/wcag/) (currently applicable accessibility standard, at level AA, for web pages and interfaces per Government of Canada policy requirements).
+- [BBC Guide to Accessible HTML Documents](https://www.bbc.co.uk/accessibility/forproducts/guides/html/)
+- GitHub's new learning platform: [GitHub Skills](https://skills.github.com/).
+- [GitHub's Getting Started documentation](https://docs.github.com/en/get-started).
+- [GitHub's Git and GitHub learning resources](https://docs.github.com/en/get-started/quickstart/git-and-github-learning-resources).
+- [Pro Git book](https://git-scm.com/book/en/v2) (focus on the Getting Started, Git Basics, and Git Branching chapters to start).
+- [Microsoft's Introduction to version control with Git learning series](https://docs.microsoft.com/en-us/learn/paths/intro-to-vc-git/).
+- [CSS Trick's Advanced Git series](https://css-tricks.com/creating-the-perfect-commit-in-git/#aa-advanced-git-series).
+- [GitHub Pages documentation](https://docs.github.com/en/pages).
+- The Web Experience Toolkit [documentation](https://wet-boew.github.io/wet-boew/docs/index-en.html) (focus on what's under the heading WET features reference) and [style guide](https://wet-boew.github.io/wet-boew-styleguide/index-en.html).
+- The [Canada.ca theme for the Web Experience Toolkit](https://wet-boew.github.io/GCWeb/index-en.html).
+- The [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).
+- [Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+- [Responsive Web design](https://web.dev/responsive-web-design-basics/) + [course](https://web.dev/learn/design/)
