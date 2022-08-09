@@ -1,5 +1,12 @@
 Welcome to the FOAEA modernisation prototype wiki!
 
+# Legislative framework
+
+- [Family Orders and Agreements Enforcement Assistance Act](https://laws-lois.justice.gc.ca/eng/acts/f-1.4/index.html)
+	- [Release of Information for Family Orders and Agreements Enforcement Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-315/index.html)
+	- [Family Support Orders and Agreements Garnishment Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-88-181/index.html)
+	- [Denial of Licences for Family Orders and Agreements Enforcement Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2020-266/index.html)
+
 # Training materials
 
 - [Mozilla Developer Network's Learn web development series](https://developer.mozilla.org/en-US/docs/Learn) (focus on the HTML, CSS, JavaScript, Web forms, and Accessibility modules to start).
