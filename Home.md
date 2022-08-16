@@ -1,5 +1,54 @@
 Welcome to the FOAEA modernisation prototype wiki!
 
+# What is FOAEA?
+
+FOAEA stands for Family Orders and Agreements Enforcement Assistance. It is:
+- an Act, the Family Orders and Agreements Enforcement Assistance Act, and its regulations;
+- a set of services defined by that Act:
+	- Release of Information, defined under Part I, generally referred to as "tracing";
+	- Garnishment of Federal Moneys to Satisfy Orders, defined under Part II, generally referred to as "interception"; and
+	- Licence Denial, defined under Part III; and
+- an application that enables the delivery of these services.
+
+# The FOAEA application
+
+The FOAEA application has two main functions:
+- case management; and
+- workflow management.
+
+# Users of the FOAEA application
+
+## External users
+
+Users who are not part of Justice Canada.
+
+### Provincial/territorial users
+
+- Provincial/territorial maintenance enforcement programs (MEPs).
+- Courts.
+- Peace officers.
+
+### Federal partners
+
+- The Canada Revenue Agency.
+- Employment and Social Development Canada.
+- Immigration, Refugees, and Citizenship Canada (Passport program).
+- Transport Canada.
+
+## Internal users
+
+Users who are part of Justice Canada.
+
+- FOAEA agents.
+- Financial officer.
+
+# Interfaces to the FOAEA application
+
+- Paper form (mailed or faxed).
+- File Transfer Protocol (FTP).
+- Managed Secure File Transfer (MSFT).
+- Web front-end
+
 # Legislative framework
 
 - [Family Orders and Agreements Enforcement Assistance Act](https://laws-lois.justice.gc.ca/eng/acts/f-1.4/index.html)
