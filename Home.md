@@ -75,3 +75,4 @@ Users who are part of Justice Canada.
 - The [Canada.ca design system](https://www.canada.ca/en/government/about/design-system.html).
 - [Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 - [Responsive Web design](https://web.dev/responsive-web-design-basics/) + [course](https://web.dev/learn/design/)
+- [Markdown Guide](https://www.markdownguide.org/)
