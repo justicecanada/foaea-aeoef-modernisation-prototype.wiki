@@ -76,3 +76,4 @@ Users who are part of Justice Canada.
 - [Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
 - [Responsive Web design](https://web.dev/responsive-web-design-basics/) + [course](https://web.dev/learn/design/)
 - [Markdown Guide](https://www.markdownguide.org/)
+- [Mermaid JS documentation (for adding diagrams to the project Wiki)](http://mermaid-js.github.io/mermaid/#/)
