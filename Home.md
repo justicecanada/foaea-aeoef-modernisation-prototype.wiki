@@ -24,7 +24,7 @@ Users who are not part of Justice Canada.
 
 ### Provincial/territorial users
 
-- [Provincial/territorial maintenance enforcement programs (MEPs)](../User-goals-and-tasks#provincialterritorial-maintenance-enforcement-programs-meps).
+- [Provincial/territorial maintenance enforcement programs (MEPs)](User-goals-and-tasks#provincialterritorial-maintenance-enforcement-programs-meps).
 - Courts.
 - Peace officers.
 
