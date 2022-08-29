@@ -61,6 +61,7 @@ Users who are part of Justice Canada.
 - [Mozilla Developer Network's Learn web development series](https://developer.mozilla.org/en-US/docs/Learn) (focus on the HTML, CSS, JavaScript, Web forms, and Accessibility modules to start).
 - [HTML](https://html.spec.whatwg.org/multipage/), [CSS](https://www.w3.org/TR/css/), and [JavaScript](https://tc39.es/ecma262/) specifications.
 - Mozilla Developer Network's [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference), and [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) references.
+- [The Modern JavaScript Tutorial](https://javascript.info/).
 - [Web Content Accessibility Guidelines 2.x](https://www.w3.org/WAI/standards-guidelines/wcag/) (currently applicable accessibility standard, at level AA, for web pages and interfaces per Government of Canada policy requirements).
 - [BBC Guide to Accessible HTML Documents](https://www.bbc.co.uk/accessibility/forproducts/guides/html/)
 - GitHub's new learning platform: [GitHub Skills](https://skills.github.com/).
