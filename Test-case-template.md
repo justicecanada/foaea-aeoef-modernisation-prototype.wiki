@@ -2,7 +2,7 @@
 ##  FLAS-IT Foaea-aeoef-modernisation-prototype Test Case
 
 |TEST CASE ID | TEST SCENARIO | TEST CASE |PRE-CONDITION | TEST STEPS | TEST DATA | EXPECTED RESULT |POST CONDITION|ACTUAL RESULT | STATUS(PASS/FAIL) |
-| :-------    |  ----------   | --------- |
+| :-------    |  ----------   | --------- |------------- |------------|-----------|-----------------|--------------|--------------|-------------------|
 
 
 
