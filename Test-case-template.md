@@ -1,9 +1,3 @@
-<style type="text/css">
-    th {
-        text-align: left;
-    }
-</style>
-
 <table>
     <tbody>
         <tr>
