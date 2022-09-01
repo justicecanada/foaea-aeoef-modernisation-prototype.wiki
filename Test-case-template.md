@@ -1,27 +1,27 @@
 <table>
     <tbody>
         <tr>
-            <th>Test case ID</th>
+            <th>ID</th>
             <td></td>
         </tr>
         <tr>
-            <th>Test scenario</th>
+            <th>Scenario</th>
             <td></td>
         </tr>
         <tr>
-            <th>Test case</th>
+            <th>Case</th>
             <td></td>
         </tr>
         <tr>
-            <th>Pre-condition</th>
+            <th>Pre-conditions</th>
             <td></td>
         </tr>
         <tr>
-            <th>Test steps</th>
+            <th>Steps</th>
             <td></td>
         </tr>
         <tr>
-            <th>Test data</th>
+            <th>Data</th>
             <td></td>
         </tr>
         <tr>
@@ -29,7 +29,7 @@
             <td></td>
         </tr>
         <tr>
-            <th>Post condition</th>
+            <th>Post conditions</th>
             <td></td>
         </tr>
         <tr>
