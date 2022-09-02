@@ -2,43 +2,47 @@
     <tbody>
         <tr>
             <th>ID</th>
-            <td>Unique identifier for a test case. e.g FMP-I-0001(I for Interception)</td>
+            <td>Unique identifier (e.g., FMP-I-0001, I for Interception)</td>
         </tr>
         <tr>
             <th>Scenario</th>
-            <td>The functionality of a system to be tested.</td>
+            <td>Usage scenario being tested</td>
         </tr>
         <tr>
-            <th>Case</th>
-            <td>A statement to tell the tester what they're going to test.</td>
+            <th>Description</th>
+            <td>What is being tested</td>
         </tr>
         <tr>
             <th>Pre-conditions</th>
-            <td>The state of a system and its environment must be before a specific test can be run</td>
+            <td>State the system must be in to run the test</td>
         </tr>
         <tr>
             <th>Steps</th>
-            <td>Execution steps to run a test case</td>
+            <td>Steps to run the test</td>
         </tr>
         <tr>
             <th>Data</th>
-            <td>Data created or selected to satisfy the execution preconditions and inputs to execute the test case.</td>
+            <td>Data used to run the test</td>
         </tr>
         <tr>
             <th>Expected result</th>
-            <td>Ideal result that the tester should get after the test case is performed.</td>
+            <td>Outcome expected after running the test</td>
         </tr>
         <tr>
             <th>Post conditions</th>
-            <td>The outcome of an action if true when the operation has completed its task</td>
+            <td>State of the system after running the test successfully</td>
         </tr>
         <tr>
             <th>Actual result</th>
-            <td>Result that a tester gets when performs a test case</td>
+            <td>Outcome obtained after running the test</td>
         </tr>
         <tr>
-            <th>Status (Pass/Fail)</th>
-            <td>Indication that a test case  meets or doesn't meet the expected result</td>
+            <th>Status</th>
+            <td>"Pass" if the actual results match the expected results, "Fail" otherwise</td>
+        </tr>
+        <tr>
+            <th>Notes/comments</th>
+            <td>Notes or comments about the test case</td>
         </tr>
     </tbody>
 </table>
