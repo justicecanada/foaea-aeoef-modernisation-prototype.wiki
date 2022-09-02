@@ -2,7 +2,7 @@
     <tbody>
         <tr>
             <th>ID</th>
-            <td>Unique identifier for a test case. e.g FMP-I-0001(I for Interception )</td>
+            <td>Unique identifier for a test case. e.g FMP-I-0001(I for Interception)</td>
         </tr>
         <tr>
             <th>Scenario</th>
@@ -14,11 +14,11 @@
         </tr>
         <tr>
             <th>Pre-conditions</th>
-            <td>The state a system and its environment must be before a specific test can be run</td>
+            <td>The state of a system and its environment must be before a specific test can be run</td>
         </tr>
         <tr>
             <th>Steps</th>
-            <td>the execution steps to run the test case</td>
+            <td>Execution steps to run a test case</td>
         </tr>
         <tr>
             <th>Data</th>
@@ -34,7 +34,7 @@
         </tr>
         <tr>
             <th>Actual result</th>
-            <td>Result that tester gets when performs a test case</td>
+            <td>Result that a tester gets when performs a test case</td>
         </tr>
         <tr>
             <th>Status (Pass/Fail)</th>
