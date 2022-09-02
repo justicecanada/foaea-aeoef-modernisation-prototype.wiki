@@ -2,7 +2,7 @@
     <tbody>
         <tr>
             <th>ID</th>
-            <td>Unique identifier (e.g., FMP-I-0001, I for Interception)</td>
+            <td><code>FOAEA-[zero-padded three-digit sequence number]</code> (e.g., <code>FOAEA-001</code>)</td>
         </tr>
         <tr>
             <th>Scenario</th>
