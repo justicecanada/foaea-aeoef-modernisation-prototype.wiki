@@ -49,3 +49,9 @@ From you clone run:
 `git fetch origin && git checkout $(git describe --tags $(git rev-list --tags=v*-gcweb --max-count=1))`
 
 Then commit the change.
+
+# Undoing the last commit
+
+To undo the last commit, but keep the changes: `git reset --soft HEAD~1`
+
+To undo the last commit and discard the changes: `git reset --hard HEAD~1`
